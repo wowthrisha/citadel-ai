@@ -1,0 +1,17 @@
+{
+  "document_id": "investor",
+  "sections": [],
+  "metadata": {
+    "source_name": "KPMG Fintech Report",
+    "source_category": "Analyst & Expert Commentary",
+    "source_weight": 0.7,
+    "weight_reason": "Professional consulting & industry analysis",
+    "jurisdiction": "India",
+    "credibility_flags": [
+      "expert_reviewed"
+    ],
+    "ingested_at": "2025-12-30T19:50:06.381804",
+    "original_file": "investor.json"
+  },
+  "source_weight": 0.7
+}

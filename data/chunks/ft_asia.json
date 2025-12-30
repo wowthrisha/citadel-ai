@@ -1,0 +1,31 @@
+{
+  "document_id": "ft_asia",
+  "chunks": [
+    "A military truck-mounted rocket launcher fires a missile during live-fire drills, with flames and smoke visible near a wooded area.",
+    "Illustration showing a hand holding a gold card with Donald Trump's portrait, overlaid with fluctuating financial charts",
+    "Russian President Vladimir Putin, Indian Prime Minister Narendra Modi and Chinese President Xi Jinping talk ahead of the Shanghai Cooperation Organisation summit in Tianjin in September.",
+    "Foreign currency dealers at Hana Bank work at desks with multiple monitors, with large screens displaying falling market data in the background.",
+    "Visitors stand and sit on a glass-floored observation deck at Thamrin Nine, viewing Jakarta's skyscraper-filled skyline.",
+    "A montage showing the Hongshan AI Building, a church-shaped building for wedding photoshoots and chart showing the value of ABS deals.",
+    "Two vendors toss watermelons to each other while unloading a truck at a market, surrounded by large stacks of watermelons.",
+    "A Meituan delivery driver facing away, with a branded delivery box, surrounded by a burger, fizzy drink and Alibaba and JD.com logos.",
+    "A technician in a cleanroom suit operates chip processing equipment surrounded by rows of machines at a semiconductor plant",
+    "A person stands in front of an electronic signboard at Hana Bank showing the Kospi falling to 3,999.13 points and the USD/KRW rate at 1,476.40.",
+    "A Pakistan International Airlines passenger plane is parked at a gate, with ground crew working nearby at Islamabad International Airport.",
+    "An artisan carefully paints a Namiki pen at a workbench, surrounded by rows of other black pens at the Pilot pen workshop."
+  ],
+  "metadata": {
+    "source_name": "Financial Times",
+    "source_category": "Professional Financial Media",
+    "source_weight": 0.85,
+    "weight_reason": "Established international financial journalism",
+    "jurisdiction": "Global",
+    "credibility_flags": [
+      "fact_checked",
+      "editorial_reviewed"
+    ],
+    "ingested_at": "2025-12-30T19:50:06.123901",
+    "original_file": "ft_asia.json"
+  },
+  "source_weight": 0.85
+}
