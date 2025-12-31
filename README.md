@@ -50,7 +50,7 @@ The user query is converted into vector embeddings.
 Relevant information is retrieved from:
 Pinecone (vector database) for semantic search
 PostgreSQL (evidence store) for references and citations
-Transformer-based re-ranking prioritizes the most relevant, recent, and credible evidence.
+cCross encoder reranking and late interaction model.
 4. Trust, Safety, and Verification
 Before generating a response, the platform performs validation checks:
 Detection of manipulated or suspicious documents
@@ -100,5 +100,4 @@ Explanation of reasoning
 Citations and reference sources
 Confidence score
 If reliable evidence is not available, the system clearly indicates that it cannot provide a recommendation.
-
-<img width="491" height="1154" alt="image" src="https://github.com/user-attachments/assets/1a85e64f-0694-4636-a3b9-52d8a0f65a87" />
+![WhatsApp Image 2026-01-01 at 01 15 43](https://github.com/user-attachments/assets/c76c9247-00b1-4cbd-9e8b-b6e449a6cfb6)
